@@ -1,5 +1,5 @@
 {
-  "originHash" : "bb22586b5a757d796136376a439422d6d182a1d96606bc806283d20e402a2309",
+  "originHash" : "d7d0ba3bd533faf93a23eca324bea19302f49f9f725c5956cc4ea577e1dd6a5b",
   "pins" : [
     {
       "identity" : "designtokenskit",
@@ -33,8 +33,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Anurag-Chourasia/UIComponentsKit.git",
       "state" : {
-        "revision" : "b9cf0c56f2881b0379eeb56e53fba1b85e9e3265",
-        "version" : "1.10.0"
+        "revision" : "e3e3f262aaef25c2dcc2b525be9a833cc6c1aa5c",
+        "version" : "1.13.0"
       }
     }
   ],
